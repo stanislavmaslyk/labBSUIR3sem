@@ -1,0 +1,14 @@
+[
+{
+  "directory": "D:/Projects/lab2/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\lab2.dir\\includes_CXX.rsp -g -std=c++17 -Wall -Wextra -o CMakeFiles\\lab2.dir\\src\\MyString.cpp.obj -c D:\\Projects\\lab2\\src\\MyString.cpp",
+  "file": "D:/Projects/lab2/src/MyString.cpp",
+  "output": "CMakeFiles/lab2.dir/src/MyString.cpp.obj"
+},
+{
+  "directory": "D:/Projects/lab2/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\lab2.dir\\includes_CXX.rsp -g -std=c++17 -Wall -Wextra -o CMakeFiles\\lab2.dir\\main.cpp.obj -c D:\\Projects\\lab2\\main.cpp",
+  "file": "D:/Projects/lab2/main.cpp",
+  "output": "CMakeFiles/lab2.dir/main.cpp.obj"
+}
+]

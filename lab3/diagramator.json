@@ -1,0 +1,130 @@
+{
+  "version": 2,
+  "output": "diagram.typ",
+  "autoExport": true,
+  "style": {
+    "styleVersion": 2,
+    "name": "GOST",
+    "font": [
+      "Times New Roman",
+      "Liberation Serif",
+      "serif"
+    ],
+    "fontSize": 13.0,
+    "nameFontSize": 14.0,
+    "stereotypeFontSize": 11.0,
+    "lineHeight": 18.0,
+    "paddingX": 8.0,
+    "paddingY": 4.0,
+    "borderWidth": 1.0,
+    "cornerRadius": 0.0,
+    "nameBold": true,
+    "kindBadge": false,
+    "colors": {
+      "text": "#000000",
+      "border": "#000000",
+      "fill": "#ffffff",
+      "headerFill": "#ffffff",
+      "edge": "#000000",
+      "badge": "#add1b2"
+    },
+    "orthogonalEdges": true,
+    "edgeMergeTargets": true,
+    "edgeEditable": false,
+    "edgeClearance": 12.0,
+    "edgePortSpacing": 20.0,
+    "edgeBendPenalty": 24.0,
+    "edgeSourceSide": "top",
+    "edgeTargetSide": "bottom",
+    "edgeWidth": 1.0,
+    "arrowSize": 12.0,
+    "edgeDashLength": 6.0,
+    "edgeDashGap": 4.0,
+    "interfaceHidesAttributes": true,
+    "showStereotype": true,
+    "templateNotation": "corner",
+    "memberIconStyle": "text",
+    "showMethodParams": true,
+    "showMethodReturnType": true
+  },
+  "positions": {
+    "class_chelnok": {
+      "x": -127.21955023000965,
+      "y": 1647.1913938555324
+    },
+    "class_entrepreneur": {
+      "x": -504.99287347234576,
+      "y": 949.8919320258937
+    },
+    "class_human": {
+      "x": 416.5785021665542,
+      "y": 416.53960250758894
+    },
+    "class_string": {
+      "x": 693.6,
+      "y": 0.0
+    },
+    "class_tourist": {
+      "x": 780.2018728797216,
+      "y": 937.7739400377734
+    },
+    "class_turist": {
+      "x": 845.2903961696928,
+      "y": 930.6235195033956
+    },
+    "struct_border_crossing": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "struct_tax_payment": {
+      "x": 1130.4,
+      "y": 0.0
+    }
+  },
+  "collapsed": {
+    "class_chelnok": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_entrepreneur": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_human": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_string": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_tourist": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_turist": {
+      "attributes": false,
+      "methods": false
+    },
+    "struct_border_crossing": {
+      "attributes": false,
+      "methods": false
+    },
+    "struct_tax_payment": {
+      "attributes": false,
+      "methods": false
+    }
+  },
+  "hidden": {
+    "class_chelnok": false,
+    "class_entrepreneur": false,
+    "class_human": false,
+    "class_string": true,
+    "class_tourist": false,
+    "class_turist": false,
+    "struct_border_crossing": true,
+    "struct_tax_payment": true
+  },
+  "connections": [],
+  "notes": []
+}

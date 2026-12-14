@@ -1,0 +1,184 @@
+{
+  "version": 2,
+  "output": "diagram.typ",
+  "autoExport": true,
+  "style": {
+    "styleVersion": 2,
+    "name": "GOST",
+    "font": [
+      "Times New Roman",
+      "Liberation Serif",
+      "serif"
+    ],
+    "fontSize": 13.0,
+    "nameFontSize": 14.0,
+    "stereotypeFontSize": 11.0,
+    "lineHeight": 18.0,
+    "paddingX": 8.0,
+    "paddingY": 4.0,
+    "borderWidth": 1.0,
+    "cornerRadius": 0.0,
+    "nameBold": true,
+    "kindBadge": false,
+    "colors": {
+      "text": "#000000",
+      "border": "#000000",
+      "fill": "#ffffff",
+      "headerFill": "#ffffff",
+      "edge": "#000000",
+      "badge": "#add1b2"
+    },
+    "orthogonalEdges": true,
+    "edgeMergeTargets": true,
+    "edgeEditable": false,
+    "edgeClearance": 12.0,
+    "edgePortSpacing": 20.0,
+    "edgeBendPenalty": 24.0,
+    "edgeSourceSide": "top",
+    "edgeTargetSide": "bottom",
+    "edgeWidth": 1.0,
+    "arrowSize": 12.0,
+    "edgeDashLength": 6.0,
+    "edgeDashGap": 4.0,
+    "interfaceHidesAttributes": true,
+    "showStereotype": true,
+    "templateNotation": "corner",
+    "memberIconStyle": "text",
+    "showMethodParams": true,
+    "showMethodReturnType": true
+  },
+  "positions": {
+    "class_chelnok": {
+      "x": 610.8869851593042,
+      "y": 1660.428528433143
+    },
+    "class_container_exception": {
+      "x": -73.60538327903109,
+      "y": 678.0449556454904
+    },
+    "class_deque": {
+      "x": 890.9271312092698,
+      "y": 419.19990477692954
+    },
+    "class_entrepreneur": {
+      "x": 228.9629679174177,
+      "y": 985.5501377697728
+    },
+    "class_exception": {
+      "x": 243.32130915755107,
+      "y": 440.8647611396124
+    },
+    "class_file_exception": {
+      "x": 960.0,
+      "y": 1074.0
+    },
+    "class_human": {
+      "x": 1203.638613467656,
+      "y": 432.2617457325248
+    },
+    "class_input_exception": {
+      "x": 389.275516943657,
+      "y": 683.6299668323104
+    },
+    "class_input_validator": {
+      "x": 926.1639028676576,
+      "y": 86.20328155748565
+    },
+    "class_string": {
+      "x": 2354.4,
+      "y": 0.0
+    },
+    "class_turist": {
+      "x": 1583.468413284108,
+      "y": 1005.3943420963872
+    },
+    "struct_border_crossing": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "struct_deque_1_1_node": {
+      "x": 946.2322528239658,
+      "y": 218.2310165377143
+    },
+    "struct_tax_payment": {
+      "x": 2791.2000000000003,
+      "y": 0.0
+    }
+  },
+  "collapsed": {
+    "class_chelnok": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_container_exception": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_deque": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_entrepreneur": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_exception": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_file_exception": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_human": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_input_exception": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_input_validator": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_string": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_turist": {
+      "attributes": false,
+      "methods": false
+    },
+    "struct_border_crossing": {
+      "attributes": false,
+      "methods": false
+    },
+    "struct_deque_1_1_node": {
+      "attributes": false,
+      "methods": false
+    },
+    "struct_tax_payment": {
+      "attributes": false,
+      "methods": false
+    }
+  },
+  "hidden": {
+    "class_chelnok": false,
+    "class_container_exception": false,
+    "class_deque": false,
+    "class_entrepreneur": false,
+    "class_exception": false,
+    "class_file_exception": true,
+    "class_human": false,
+    "class_input_exception": false,
+    "class_input_validator": true,
+    "class_string": true,
+    "class_turist": false,
+    "struct_border_crossing": true,
+    "struct_deque_1_1_node": false,
+    "struct_tax_payment": true
+  },
+  "connections": [],
+  "notes": []
+}

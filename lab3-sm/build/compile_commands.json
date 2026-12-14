@@ -1,0 +1,20 @@
+[
+{
+  "directory": "D:/Projects/lab3-sm/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\lab3.dir\\includes_CXX.rsp -g -o CMakeFiles\\lab3.dir\\src\\main.cpp.obj -c D:\\Projects\\lab3-sm\\src\\main.cpp",
+  "file": "D:/Projects/lab3-sm/src/main.cpp",
+  "output": "CMakeFiles/lab3.dir/src/main.cpp.obj"
+},
+{
+  "directory": "D:/Projects/lab3-sm/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\lab3.dir\\includes_CXX.rsp -g -o CMakeFiles\\lab3.dir\\src\\Human.cpp.obj -c D:\\Projects\\lab3-sm\\src\\Human.cpp",
+  "file": "D:/Projects/lab3-sm/src/Human.cpp",
+  "output": "CMakeFiles/lab3.dir/src/Human.cpp.obj"
+},
+{
+  "directory": "D:/Projects/lab3-sm/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\lab3.dir\\includes_CXX.rsp -g -o CMakeFiles\\lab3.dir\\src\\MyString.cpp.obj -c D:\\Projects\\lab3-sm\\src\\MyString.cpp",
+  "file": "D:/Projects/lab3-sm/src/MyString.cpp",
+  "output": "CMakeFiles/lab3.dir/src/MyString.cpp.obj"
+}
+]

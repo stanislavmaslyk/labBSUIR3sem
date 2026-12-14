@@ -1,0 +1,50 @@
+[
+{
+  "directory": "D:/Projects/lab3/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/lab3.dir/includes_CXX.rsp -g -std=c++26 -o CMakeFiles\\lab3.dir\\src\\main.cpp.obj -c D:\\Projects\\lab3\\src\\main.cpp",
+  "file": "D:/Projects/lab3/src/main.cpp",
+  "output": "CMakeFiles/lab3.dir/src/main.cpp.obj"
+},
+{
+  "directory": "D:/Projects/lab3/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/lab3.dir/includes_CXX.rsp -g -std=c++26 -o CMakeFiles\\lab3.dir\\src\\Menu.cpp.obj -c D:\\Projects\\lab3\\src\\Menu.cpp",
+  "file": "D:/Projects/lab3/src/Menu.cpp",
+  "output": "CMakeFiles/lab3.dir/src/Menu.cpp.obj"
+},
+{
+  "directory": "D:/Projects/lab3/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/lab3.dir/includes_CXX.rsp -g -std=c++26 -o CMakeFiles\\lab3.dir\\src\\Human.cpp.obj -c D:\\Projects\\lab3\\src\\Human.cpp",
+  "file": "D:/Projects/lab3/src/Human.cpp",
+  "output": "CMakeFiles/lab3.dir/src/Human.cpp.obj"
+},
+{
+  "directory": "D:/Projects/lab3/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/lab3.dir/includes_CXX.rsp -g -std=c++26 -o CMakeFiles\\lab3.dir\\src\\Entrepreneur.cpp.obj -c D:\\Projects\\lab3\\src\\Entrepreneur.cpp",
+  "file": "D:/Projects/lab3/src/Entrepreneur.cpp",
+  "output": "CMakeFiles/lab3.dir/src/Entrepreneur.cpp.obj"
+},
+{
+  "directory": "D:/Projects/lab3/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/lab3.dir/includes_CXX.rsp -g -std=c++26 -o CMakeFiles\\lab3.dir\\src\\Tourist.cpp.obj -c D:\\Projects\\lab3\\src\\Tourist.cpp",
+  "file": "D:/Projects/lab3/src/Tourist.cpp",
+  "output": "CMakeFiles/lab3.dir/src/Tourist.cpp.obj"
+},
+{
+  "directory": "D:/Projects/lab3/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/lab3.dir/includes_CXX.rsp -g -std=c++26 -o CMakeFiles\\lab3.dir\\src\\Chelnok.cpp.obj -c D:\\Projects\\lab3\\src\\Chelnok.cpp",
+  "file": "D:/Projects/lab3/src/Chelnok.cpp",
+  "output": "CMakeFiles/lab3.dir/src/Chelnok.cpp.obj"
+},
+{
+  "directory": "D:/Projects/lab3/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/lab3.dir/includes_CXX.rsp -g -std=c++26 -o CMakeFiles\\lab3.dir\\src\\MyString.cpp.obj -c D:\\Projects\\lab3\\src\\MyString.cpp",
+  "file": "D:/Projects/lab3/src/MyString.cpp",
+  "output": "CMakeFiles/lab3.dir/src/MyString.cpp.obj"
+},
+{
+  "directory": "D:/Projects/lab3/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/lab3.dir/includes_CXX.rsp -g -std=c++26 -o CMakeFiles\\lab3.dir\\src\\Edit.cpp.obj -c D:\\Projects\\lab3\\src\\Edit.cpp",
+  "file": "D:/Projects/lab3/src/Edit.cpp",
+  "output": "CMakeFiles/lab3.dir/src/Edit.cpp.obj"
+}
+]

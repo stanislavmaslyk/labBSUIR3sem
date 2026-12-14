@@ -1,0 +1,62 @@
+[
+{
+  "directory": "D:/Projects/lab4/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/Lab4.dir/includes_CXX.rsp -g -std=c++26 -Wall -Wextra -pedantic -o CMakeFiles\\Lab4.dir\\src\\main.cpp.obj -c D:\\Projects\\lab4\\src\\main.cpp",
+  "file": "D:/Projects/lab4/src/main.cpp",
+  "output": "CMakeFiles/Lab4.dir/src/main.cpp.obj"
+},
+{
+  "directory": "D:/Projects/lab4/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/Lab4.dir/includes_CXX.rsp -g -std=c++26 -Wall -Wextra -pedantic -o CMakeFiles\\Lab4.dir\\src\\App.cpp.obj -c D:\\Projects\\lab4\\src\\App.cpp",
+  "file": "D:/Projects/lab4/src/App.cpp",
+  "output": "CMakeFiles/Lab4.dir/src/App.cpp.obj"
+},
+{
+  "directory": "D:/Projects/lab4/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/Lab4.dir/includes_CXX.rsp -g -std=c++26 -Wall -Wextra -pedantic -o CMakeFiles\\Lab4.dir\\src\\MyString.cpp.obj -c D:\\Projects\\lab4\\src\\MyString.cpp",
+  "file": "D:/Projects/lab4/src/MyString.cpp",
+  "output": "CMakeFiles/Lab4.dir/src/MyString.cpp.obj"
+},
+{
+  "directory": "D:/Projects/lab4/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/Lab4.dir/includes_CXX.rsp -g -std=c++26 -Wall -Wextra -pedantic -o CMakeFiles\\Lab4.dir\\src\\Human.cpp.obj -c D:\\Projects\\lab4\\src\\Human.cpp",
+  "file": "D:/Projects/lab4/src/Human.cpp",
+  "output": "CMakeFiles/Lab4.dir/src/Human.cpp.obj"
+},
+{
+  "directory": "D:/Projects/lab4/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/Lab4.dir/includes_CXX.rsp -g -std=c++26 -Wall -Wextra -pedantic -o CMakeFiles\\Lab4.dir\\src\\Entrepreneur.cpp.obj -c D:\\Projects\\lab4\\src\\Entrepreneur.cpp",
+  "file": "D:/Projects/lab4/src/Entrepreneur.cpp",
+  "output": "CMakeFiles/Lab4.dir/src/Entrepreneur.cpp.obj"
+},
+{
+  "directory": "D:/Projects/lab4/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/Lab4.dir/includes_CXX.rsp -g -std=c++26 -Wall -Wextra -pedantic -o CMakeFiles\\Lab4.dir\\src\\Turist.cpp.obj -c D:\\Projects\\lab4\\src\\Turist.cpp",
+  "file": "D:/Projects/lab4/src/Turist.cpp",
+  "output": "CMakeFiles/Lab4.dir/src/Turist.cpp.obj"
+},
+{
+  "directory": "D:/Projects/lab4/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/Lab4.dir/includes_CXX.rsp -g -std=c++26 -Wall -Wextra -pedantic -o CMakeFiles\\Lab4.dir\\src\\Chelnok.cpp.obj -c D:\\Projects\\lab4\\src\\Chelnok.cpp",
+  "file": "D:/Projects/lab4/src/Chelnok.cpp",
+  "output": "CMakeFiles/Lab4.dir/src/Chelnok.cpp.obj"
+},
+{
+  "directory": "D:/Projects/lab4/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/Lab4.dir/includes_CXX.rsp -g -std=c++26 -Wall -Wextra -pedantic -o CMakeFiles\\Lab4.dir\\src\\Deque.cpp.obj -c D:\\Projects\\lab4\\src\\Deque.cpp",
+  "file": "D:/Projects/lab4/src/Deque.cpp",
+  "output": "CMakeFiles/Lab4.dir/src/Deque.cpp.obj"
+},
+{
+  "directory": "D:/Projects/lab4/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/Lab4.dir/includes_CXX.rsp -g -std=c++26 -Wall -Wextra -pedantic -o CMakeFiles\\Lab4.dir\\src\\Database.cpp.obj -c D:\\Projects\\lab4\\src\\Database.cpp",
+  "file": "D:/Projects/lab4/src/Database.cpp",
+  "output": "CMakeFiles/Lab4.dir/src/Database.cpp.obj"
+},
+{
+  "directory": "D:/Projects/lab4/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/Lab4.dir/includes_CXX.rsp -g -std=c++26 -Wall -Wextra -pedantic -o CMakeFiles\\Lab4.dir\\src\\Menu.cpp.obj -c D:\\Projects\\lab4\\src\\Menu.cpp",
+  "file": "D:/Projects/lab4/src/Menu.cpp",
+  "output": "CMakeFiles/Lab4.dir/src/Menu.cpp.obj"
+}
+]

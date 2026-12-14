@@ -1,0 +1,14 @@
+[
+{
+  "directory": "D:/Projects/Lab1/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\my_program.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\my_program.dir\\src\\Line.cpp.obj -c D:\\Projects\\Lab1\\src\\Line.cpp",
+  "file": "D:/Projects/Lab1/src/Line.cpp",
+  "output": "CMakeFiles/my_program.dir/src/Line.cpp.obj"
+},
+{
+  "directory": "D:/Projects/Lab1/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\my_program.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\my_program.dir\\src\\main.cpp.obj -c D:\\Projects\\Lab1\\src\\main.cpp",
+  "file": "D:/Projects/Lab1/src/main.cpp",
+  "output": "CMakeFiles/my_program.dir/src/main.cpp.obj"
+}
+]
