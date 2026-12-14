@@ -1,3 +1,0 @@
-D:/Projects/lab3-sm/build/CMakeFiles/lab3.dir
-D:/Projects/lab3-sm/build/CMakeFiles/edit_cache.dir
-D:/Projects/lab3-sm/build/CMakeFiles/rebuild_cache.dir
