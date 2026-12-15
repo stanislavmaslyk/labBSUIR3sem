@@ -1,0 +1,239 @@
+{
+  "version": 2,
+  "output": "diagram.typ",
+  "autoExport": true,
+  "style": {
+    "styleVersion": 2,
+    "name": "GOST",
+    "font": [
+      "Times New Roman",
+      "Liberation Serif",
+      "serif"
+    ],
+    "fontSize": 13.0,
+    "nameFontSize": 14.0,
+    "stereotypeFontSize": 11.0,
+    "lineHeight": 18.0,
+    "paddingX": 8.0,
+    "paddingY": 4.0,
+    "borderWidth": 1.0,
+    "cornerRadius": 0.0,
+    "nameBold": true,
+    "kindBadge": false,
+    "colors": {
+      "text": "#000000",
+      "border": "#000000",
+      "fill": "#ffffff",
+      "headerFill": "#ffffff",
+      "edge": "#000000",
+      "badge": "#add1b2"
+    },
+    "orthogonalEdges": true,
+    "edgeMergeTargets": true,
+    "edgeEditable": false,
+    "edgeClearance": 12.0,
+    "edgePortSpacing": 20.0,
+    "edgeBendPenalty": 24.0,
+    "edgeSourceSide": "top",
+    "edgeTargetSide": "bottom",
+    "edgeWidth": 1.0,
+    "arrowSize": 12.0,
+    "edgeDashLength": 6.0,
+    "edgeDashGap": 4.0,
+    "interfaceHidesAttributes": true,
+    "showStereotype": true,
+    "templateNotation": "corner",
+    "memberIconStyle": "text",
+    "showMethodParams": true,
+    "showMethodReturnType": true
+  },
+  "positions": {
+    "class_algorithm": {
+      "x": 457.6293994713312,
+      "y": -134.75769561866048
+    },
+    "class_chelnok": {
+      "x": 762.7067595149999,
+      "y": 2280.691118565306
+    },
+    "class_container": {
+      "x": 956.7856028892384,
+      "y": 184.81027798285112
+    },
+    "class_container_exception": {
+      "x": 2137.783222703282,
+      "y": 384.0708736224036
+    },
+    "class_entrepreneur": {
+      "x": 412.5497423558163,
+      "y": 1456.3228857781296
+    },
+    "class_exception": {
+      "x": 2587.1345043905353,
+      "y": 16.561729683403584
+    },
+    "class_file": {
+      "x": -269.94595468338747,
+      "y": 407.841646418728
+    },
+    "class_file__bin": {
+      "x": -429.95364983675177,
+      "y": 701.0957036702112
+    },
+    "class_file__txt": {
+      "x": 3.5591798138609647,
+      "y": 701.6867900115561
+    },
+    "class_file_exception": {
+      "x": 2599.3409362329585,
+      "y": 399.6506466993643
+    },
+    "class_human": {
+      "x": 1368.9714187357329,
+      "y": 747.1053790796111
+    },
+    "class_input_exception": {
+      "x": 3006.5559713087887,
+      "y": 381.6814062956713
+    },
+    "class_input_validator": {
+      "x": 0.0,
+      "y": 768.0
+    },
+    "class_iterator": {
+      "x": 498.4204447588024,
+      "y": 514.914336834835
+    },
+    "class_string": {
+      "x": 960.0,
+      "y": 768.0
+    },
+    "class_turist": {
+      "x": 1670.2326201473184,
+      "y": 1445.7776360891633
+    },
+    "struct_border_crossing": {
+      "x": 480.0,
+      "y": 0.0
+    },
+    "struct_container_1_1_node": {
+      "x": 1039.047137176788,
+      "y": -117.96400722309644
+    },
+    "struct_database": {
+      "x": 742.0983934814861,
+      "y": 1098.3759783661649
+    },
+    "struct_tax_payment": {
+      "x": 1396.8,
+      "y": 768.0
+    }
+  },
+  "collapsed": {
+    "class_algorithm": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_chelnok": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_container": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_container_exception": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_entrepreneur": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_exception": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_file": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_file__bin": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_file__txt": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_file_exception": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_human": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_input_exception": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_input_validator": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_iterator": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_string": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_turist": {
+      "attributes": false,
+      "methods": false
+    },
+    "struct_border_crossing": {
+      "attributes": false,
+      "methods": false
+    },
+    "struct_container_1_1_node": {
+      "attributes": false,
+      "methods": false
+    },
+    "struct_database": {
+      "attributes": false,
+      "methods": false
+    },
+    "struct_tax_payment": {
+      "attributes": false,
+      "methods": false
+    }
+  },
+  "hidden": {
+    "class_algorithm": false,
+    "class_chelnok": false,
+    "class_container": false,
+    "class_container_exception": false,
+    "class_entrepreneur": false,
+    "class_exception": false,
+    "class_file": false,
+    "class_file__bin": false,
+    "class_file__txt": false,
+    "class_file_exception": false,
+    "class_human": false,
+    "class_input_exception": false,
+    "class_input_validator": true,
+    "class_iterator": false,
+    "class_string": true,
+    "class_turist": false,
+    "struct_border_crossing": true,
+    "struct_container_1_1_node": false,
+    "struct_database": false,
+    "struct_tax_payment": true
+  },
+  "hiddenRelationTypes": [],
+  "connections": [],
+  "notes": []
+}

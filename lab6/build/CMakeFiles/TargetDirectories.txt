@@ -1,3 +1,0 @@
-D:/Projects/lab6/build/CMakeFiles/Lab6.dir
-D:/Projects/lab6/build/CMakeFiles/edit_cache.dir
-D:/Projects/lab6/build/CMakeFiles/rebuild_cache.dir
