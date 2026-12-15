@@ -1,5 +1,6 @@
-CMakeFiles/Lab5.dir/src/Deque.cpp.obj: D:\Projects\lab5\src\Deque.cpp \
- D:/Projects/lab5/include/Deque.hpp \
+CMakeFiles/Lab5.dir/src/Deque.cpp.obj: \
+ D:\Projects\Лабортаторные\lab5\src\Deque.cpp \
+ D:/Projects/Лабортаторные/lab5/include/Deque.hpp \
  C:/msys64/ucrt64/include/c++/16.1.0/cstddef \
  C:/msys64/ucrt64/include/c++/16.1.0/x86_64-w64-mingw32/bits/c++config.h \
  C:/msys64/ucrt64/include/c++/16.1.0/x86_64-w64-mingw32/bits/os_defines.h \
@@ -183,10 +184,11 @@ CMakeFiles/Lab5.dir/src/Deque.cpp.obj: D:\Projects\lab5\src\Deque.cpp \
  C:/msys64/ucrt64/include/c++/16.1.0/bits/ostream.tcc \
  C:/msys64/ucrt64/include/c++/16.1.0/istream \
  C:/msys64/ucrt64/include/c++/16.1.0/bits/istream.tcc \
- D:/Projects/lab5/include/Chelnok.hpp \
- D:/Projects/lab5/include/Entrepreneur.hpp \
- D:/Projects/lab5/include/Human.hpp D:/Projects/lab5/include/Utils.hpp \
- D:/Projects/lab5/include/MyString.h \
+ D:/Projects/Лабортаторные/lab5/include/Chelnok.hpp \
+ D:/Projects/Лабортаторные/lab5/include/Entrepreneur.hpp \
+ D:/Projects/Лабортаторные/lab5/include/Human.hpp \
+ D:/Projects/Лабортаторные/lab5/include/Utils.hpp \
+ D:/Projects/Лабортаторные/lab5/include/MyString.h \
  C:/msys64/ucrt64/include/c++/16.1.0/cmath \
  C:/msys64/ucrt64/include/math.h \
  C:/msys64/ucrt64/include/c++/16.1.0/bits/specfun.h \
@@ -207,13 +209,13 @@ CMakeFiles/Lab5.dir/src/Deque.cpp.obj: D:\Projects\lab5\src\Deque.cpp \
  C:/msys64/ucrt64/include/c++/16.1.0/bits/stl_vector.h \
  C:/msys64/ucrt64/include/c++/16.1.0/bits/stl_bvector.h \
  C:/msys64/ucrt64/include/c++/16.1.0/bits/vector.tcc \
- D:/Projects/lab5/include/Turist.hpp \
- D:/Projects/lab5/include/Exceptions.hpp \
- D:/Projects/lab5/include/Exception.hpp \
- D:/Projects/lab5/include/ExceptionCodes.hpp \
- D:/Projects/lab5/include/InputException.hpp \
- D:/Projects/lab5/include/FileException.hpp \
- D:/Projects/lab5/include/ContainerException.hpp \
+ D:/Projects/Лабортаторные/lab5/include/Turist.hpp \
+ D:/Projects/Лабортаторные/lab5/include/Exceptions.hpp \
+ D:/Projects/Лабортаторные/lab5/include/Exception.hpp \
+ D:/Projects/Лабортаторные/lab5/include/ExceptionCodes.hpp \
+ D:/Projects/Лабортаторные/lab5/include/InputException.hpp \
+ D:/Projects/Лабортаторные/lab5/include/FileException.hpp \
+ D:/Projects/Лабортаторные/lab5/include/ContainerException.hpp \
  C:/msys64/ucrt64/include/c++/16.1.0/utility \
  C:/msys64/ucrt64/include/c++/16.1.0/bits/stl_relops.h \
  C:/msys64/ucrt64/include/c++/16.1.0/bits/intcmp.h

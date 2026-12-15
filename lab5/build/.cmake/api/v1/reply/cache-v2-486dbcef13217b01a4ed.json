@@ -55,7 +55,7 @@
 				}
 			],
 			"type" : "INTERNAL",
-			"value" : "d:/Projects/lab5/build"
+			"value" : "d:/Projects/\u041b\u0430\u0431\u043e\u0440\u0442\u0430\u0442\u043e\u0440\u043d\u044b\u0435/lab5/build"
 		},
 		{
 			"name" : "CMAKE_CACHE_MAJOR_VERSION",
@@ -155,10 +155,10 @@
 				},
 				{
 					"name" : "HELPSTRING",
-					"value" : "No help, variable specified on the command line."
+					"value" : "CXX compiler"
 				}
 			],
-			"type" : "FILEPATH",
+			"type" : "STRING",
 			"value" : "C:/msys64/ucrt64/bin/g++.exe"
 		},
 		{
@@ -302,18 +302,6 @@
 			"value" : "C:/msys64/ucrt64/bin/gcc.exe"
 		},
 		{
-			"name" : "CMAKE_DIAGNOSTIC_INIT",
-			"properties" : 
-			[
-				{
-					"name" : "HELPSTRING",
-					"value" : "Set initial state for CMake diagnostics; used to persist state set by command-line options across invocations."
-				}
-			],
-			"type" : "INTERNAL",
-			"value" : "CMD_AUTHOR=WARN;CMD_DEPRECATED=WARN;CMD_EXPERIMENTAL=WARN;CMD_INSTALL_ABSOLUTE_DESTINATION=IGNORE;CMD_POLICY=WARN;CMD_UNINITIALIZED=IGNORE;CMD_UNUSED_CLI=IGNORE"
-		},
-		{
 			"name" : "CMAKE_DLLTOOL",
 			"properties" : 
 			[
@@ -328,30 +316,6 @@
 			],
 			"type" : "FILEPATH",
 			"value" : "C:/msys64/ucrt64/bin/dlltool.exe"
-		},
-		{
-			"name" : "CMAKE_EDIT_COMMAND",
-			"properties" : 
-			[
-				{
-					"name" : "HELPSTRING",
-					"value" : "Path to cache edit program executable."
-				}
-			],
-			"type" : "INTERNAL",
-			"value" : "C:/Program Files/CMake/bin/cmake-gui.exe"
-		},
-		{
-			"name" : "CMAKE_ERROR_DEPRECATED",
-			"properties" : 
-			[
-				{
-					"name" : "HELPSTRING",
-					"value" : "Deprecated.  Use -W[no-]error=deprecated instead."
-				}
-			],
-			"type" : "INTERNAL",
-			"value" : "OFF"
 		},
 		{
 			"name" : "CMAKE_EXECUTABLE_FORMAT",
@@ -479,7 +443,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "D:/Projects/lab5/build/CMakeFiles/pkgRedirects"
+			"value" : "D:/Projects/\u041b\u0430\u0431\u043e\u0440\u0442\u0430\u0442\u043e\u0440\u043d\u044b\u0435/lab5/build/CMakeFiles/pkgRedirects"
 		},
 		{
 			"name" : "CMAKE_GENERATOR",
@@ -551,7 +515,7 @@
 				}
 			],
 			"type" : "INTERNAL",
-			"value" : "D:/Projects/lab5"
+			"value" : "D:/Projects/\u041b\u0430\u0431\u043e\u0440\u0442\u0430\u0442\u043e\u0440\u043d\u044b\u0435/lab5"
 		},
 		{
 			"name" : "CMAKE_INSTALL_PREFIX",
@@ -1214,18 +1178,6 @@
 			"value" : "FALSE"
 		},
 		{
-			"name" : "CMAKE_WARN_DEPRECATED",
-			"properties" : 
-			[
-				{
-					"name" : "HELPSTRING",
-					"value" : "Deprecated.  Use -W[no-]deprecated instead."
-				}
-			],
-			"type" : "INTERNAL",
-			"value" : "ON"
-		},
-		{
 			"name" : "Lab5_BINARY_DIR",
 			"properties" : 
 			[
@@ -1235,7 +1187,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "D:/Projects/lab5/build"
+			"value" : "D:/Projects/\u041b\u0430\u0431\u043e\u0440\u0442\u0430\u0442\u043e\u0440\u043d\u044b\u0435/lab5/build"
 		},
 		{
 			"name" : "Lab5_IS_TOP_LEVEL",
@@ -1259,7 +1211,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "D:/Projects/lab5"
+			"value" : "D:/Projects/\u041b\u0430\u0431\u043e\u0440\u0442\u0430\u0442\u043e\u0440\u043d\u044b\u0435/lab5"
 		}
 	],
 	"kind" : "cache",

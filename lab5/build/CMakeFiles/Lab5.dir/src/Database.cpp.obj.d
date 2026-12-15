@@ -1,9 +1,11 @@
 CMakeFiles/Lab5.dir/src/Database.cpp.obj: \
- D:\Projects\lab5\src\Database.cpp D:/Projects/lab5/include/Database.hpp \
- D:/Projects/lab5/include/Chelnok.hpp \
- D:/Projects/lab5/include/Entrepreneur.hpp \
- D:/Projects/lab5/include/Human.hpp D:/Projects/lab5/include/Utils.hpp \
- D:/Projects/lab5/include/MyString.h \
+ D:\Projects\Лабортаторные\lab5\src\Database.cpp \
+ D:/Projects/Лабортаторные/lab5/include/Database.hpp \
+ D:/Projects/Лабортаторные/lab5/include/Chelnok.hpp \
+ D:/Projects/Лабортаторные/lab5/include/Entrepreneur.hpp \
+ D:/Projects/Лабортаторные/lab5/include/Human.hpp \
+ D:/Projects/Лабортаторные/lab5/include/Utils.hpp \
+ D:/Projects/Лабортаторные/lab5/include/MyString.h \
  C:/msys64/ucrt64/include/c++/16.1.0/iostream \
  C:/msys64/ucrt64/include/c++/16.1.0/bits/requires_hosted.h \
  C:/msys64/ucrt64/include/c++/16.1.0/x86_64-w64-mingw32/bits/c++config.h \
@@ -206,4 +208,5 @@ CMakeFiles/Lab5.dir/src/Database.cpp.obj: \
  C:/msys64/ucrt64/include/c++/16.1.0/bits/stl_vector.h \
  C:/msys64/ucrt64/include/c++/16.1.0/bits/stl_bvector.h \
  C:/msys64/ucrt64/include/c++/16.1.0/bits/vector.tcc \
- D:/Projects/lab5/include/Turist.hpp D:/Projects/lab5/include/Deque.hpp
+ D:/Projects/Лабортаторные/lab5/include/Turist.hpp \
+ D:/Projects/Лабортаторные/lab5/include/Deque.hpp

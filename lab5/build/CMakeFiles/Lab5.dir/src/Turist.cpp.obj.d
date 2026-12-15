@@ -1,6 +1,9 @@
-CMakeFiles/Lab5.dir/src/Turist.cpp.obj: D:\Projects\lab5\src\Turist.cpp \
- D:/Projects/lab5/include/Turist.hpp D:/Projects/lab5/include/Human.hpp \
- D:/Projects/lab5/include/Utils.hpp D:/Projects/lab5/include/MyString.h \
+CMakeFiles/Lab5.dir/src/Turist.cpp.obj: \
+ D:\Projects\Лабортаторные\lab5\src\Turist.cpp \
+ D:/Projects/Лабортаторные/lab5/include/Turist.hpp \
+ D:/Projects/Лабортаторные/lab5/include/Human.hpp \
+ D:/Projects/Лабортаторные/lab5/include/Utils.hpp \
+ D:/Projects/Лабортаторные/lab5/include/MyString.h \
  C:/msys64/ucrt64/include/c++/16.1.0/iostream \
  C:/msys64/ucrt64/include/c++/16.1.0/bits/requires_hosted.h \
  C:/msys64/ucrt64/include/c++/16.1.0/x86_64-w64-mingw32/bits/c++config.h \
@@ -203,10 +206,10 @@ CMakeFiles/Lab5.dir/src/Turist.cpp.obj: D:\Projects\lab5\src\Turist.cpp \
  C:/msys64/ucrt64/include/c++/16.1.0/bits/stl_vector.h \
  C:/msys64/ucrt64/include/c++/16.1.0/bits/stl_bvector.h \
  C:/msys64/ucrt64/include/c++/16.1.0/bits/vector.tcc \
- D:/Projects/lab5/include/InputValidator.hpp \
- D:/Projects/lab5/include/Exceptions.hpp \
- D:/Projects/lab5/include/Exception.hpp \
- D:/Projects/lab5/include/ExceptionCodes.hpp \
- D:/Projects/lab5/include/InputException.hpp \
- D:/Projects/lab5/include/FileException.hpp \
- D:/Projects/lab5/include/ContainerException.hpp
+ D:/Projects/Лабортаторные/lab5/include/InputValidator.hpp \
+ D:/Projects/Лабортаторные/lab5/include/Exceptions.hpp \
+ D:/Projects/Лабортаторные/lab5/include/Exception.hpp \
+ D:/Projects/Лабортаторные/lab5/include/ExceptionCodes.hpp \
+ D:/Projects/Лабортаторные/lab5/include/InputException.hpp \
+ D:/Projects/Лабортаторные/lab5/include/FileException.hpp \
+ D:/Projects/Лабортаторные/lab5/include/ContainerException.hpp

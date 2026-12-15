@@ -1,3 +1,3 @@
-D:/Projects/lab5/build/CMakeFiles/Lab5.dir
-D:/Projects/lab5/build/CMakeFiles/edit_cache.dir
-D:/Projects/lab5/build/CMakeFiles/rebuild_cache.dir
+D:/Projects/Лабортаторные/lab5/build/CMakeFiles/Lab5.dir
+D:/Projects/Лабортаторные/lab5/build/CMakeFiles/edit_cache.dir
+D:/Projects/Лабортаторные/lab5/build/CMakeFiles/rebuild_cache.dir

@@ -1,8 +1,8 @@
 CMakeFiles/Lab5.dir/src/InputException.cpp.obj: \
- D:\Projects\lab5\src\InputException.cpp \
- D:/Projects/lab5/include/InputException.hpp \
- D:/Projects/lab5/include/Exception.hpp \
- D:/Projects/lab5/include/ExceptionCodes.hpp \
+ D:\Projects\Лабортаторные\lab5\src\InputException.cpp \
+ D:/Projects/Лабортаторные/lab5/include/InputException.hpp \
+ D:/Projects/Лабортаторные/lab5/include/Exception.hpp \
+ D:/Projects/Лабортаторные/lab5/include/ExceptionCodes.hpp \
  C:/msys64/ucrt64/include/c++/16.1.0/iostream \
  C:/msys64/ucrt64/include/c++/16.1.0/bits/requires_hosted.h \
  C:/msys64/ucrt64/include/c++/16.1.0/x86_64-w64-mingw32/bits/c++config.h \

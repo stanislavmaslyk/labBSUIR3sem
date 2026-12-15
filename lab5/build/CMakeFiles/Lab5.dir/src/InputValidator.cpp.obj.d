@@ -1,9 +1,9 @@
 CMakeFiles/Lab5.dir/src/InputValidator.cpp.obj: \
- D:\Projects\lab5\src\InputValidator.cpp \
- D:/Projects/lab5/include/InputValidator.hpp \
- D:/Projects/lab5/include/Exceptions.hpp \
- D:/Projects/lab5/include/Exception.hpp \
- D:/Projects/lab5/include/ExceptionCodes.hpp \
+ D:\Projects\Лабортаторные\lab5\src\InputValidator.cpp \
+ D:/Projects/Лабортаторные/lab5/include/InputValidator.hpp \
+ D:/Projects/Лабортаторные/lab5/include/Exceptions.hpp \
+ D:/Projects/Лабортаторные/lab5/include/Exception.hpp \
+ D:/Projects/Лабортаторные/lab5/include/ExceptionCodes.hpp \
  C:/msys64/ucrt64/include/c++/16.1.0/iostream \
  C:/msys64/ucrt64/include/c++/16.1.0/bits/requires_hosted.h \
  C:/msys64/ucrt64/include/c++/16.1.0/x86_64-w64-mingw32/bits/c++config.h \
@@ -186,9 +186,9 @@ CMakeFiles/Lab5.dir/src/InputValidator.cpp.obj: \
  C:/msys64/ucrt64/include/c++/16.1.0/bits/ostream.tcc \
  C:/msys64/ucrt64/include/c++/16.1.0/istream \
  C:/msys64/ucrt64/include/c++/16.1.0/bits/istream.tcc \
- D:/Projects/lab5/include/InputException.hpp \
- D:/Projects/lab5/include/FileException.hpp \
- D:/Projects/lab5/include/ContainerException.hpp \
+ D:/Projects/Лабортаторные/lab5/include/InputException.hpp \
+ D:/Projects/Лабортаторные/lab5/include/FileException.hpp \
+ D:/Projects/Лабортаторные/lab5/include/ContainerException.hpp \
  C:/msys64/ucrt64/include/c++/16.1.0/algorithm \
  C:/msys64/ucrt64/include/c++/16.1.0/bits/ranges_algo.h \
  C:/msys64/ucrt64/include/c++/16.1.0/pstl/glue_algorithm_defs.h \

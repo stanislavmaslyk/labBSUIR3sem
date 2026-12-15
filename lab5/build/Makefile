@@ -56,18 +56,18 @@ RM = C:\msys64\ucrt64\bin\cmake.exe -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = D:\Projects\lab5
+CMAKE_SOURCE_DIR = D:\Projects\Лабортаторные\lab5
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = D:\Projects\lab5\build
+CMAKE_BINARY_DIR = D:\Projects\Лабортаторные\lab5\build
 
 #=============================================================================
 # Targets provided globally by CMake.
 
 # Special rule for the target edit_cache
 edit_cache:
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Running CMake cache editor..."
-	"C:\Program Files\CMake\bin\cmake-gui.exe" -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR)
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "No interactive CMake dialog available..."
+	C:\msys64\ucrt64\bin\cmake.exe -E echo "No interactive CMake dialog available."
 .PHONY : edit_cache
 
 # Special rule for the target edit_cache
@@ -86,9 +86,9 @@ rebuild_cache/fast: rebuild_cache
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start D:\Projects\lab5\build\CMakeFiles D:\Projects\lab5\build\\CMakeFiles\progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start D:\Projects\Лабортаторные\lab5\build\CMakeFiles D:\Projects\Лабортаторные\lab5\build\\CMakeFiles\progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start D:\Projects\lab5\build\CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start D:\Projects\Лабортаторные\lab5\build\CMakeFiles 0
 .PHONY : all
 
 # The main clean target

@@ -25,9 +25,9 @@ std::string trim(const std::string& text)
     return text.substr(begin, end - begin + 1);
 }
 
-std::string askFileName(const char* text, const char* defaultName)
+std::string askFileName(const char* prompt, const char* defaultName)
 {
-    std::cout << text << " [" << defaultName << "]: ";
+    std::cout << prompt << " [" << defaultName << "]: ";
     std::string line;
     if (!std::getline(std::cin, line))
     {

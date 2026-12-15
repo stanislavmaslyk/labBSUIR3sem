@@ -13,13 +13,13 @@
 // --- Node ---
 
 template <typename T>
-Container<T>::Node::Node(const T& val)
+Node<T>::Node(const T& val)
     : data(val), prev(nullptr), next(nullptr)
 {
 }
 
 template <typename T>
-Container<T>::Node::Node(T&& val)
+Node<T>::Node(T&& val)
     : data(std::move(val)), prev(nullptr), next(nullptr)
 {
 }
@@ -29,7 +29,7 @@ Container<T>::Node::Node(T&& val)
 template <typename T>
 Container<T>::Container(const Container& other)
 {
-    Node* curr = other.head;
+    Node<T>* curr = other.head;
     while (curr)
     {
         push_back(curr->data);
@@ -58,7 +58,7 @@ Container<T>& Container<T>::operator=(const Container& other)
     if (this != &other)
     {
         clear();
-        Node* curr = other.head;
+        Node<T>* curr = other.head;
         while (curr)
         {
             push_back(curr->data);
@@ -89,7 +89,7 @@ Container<T>& Container<T>::operator=(Container&& other) noexcept
 template <typename T>
 void Container<T>::push_back(const T& value)
 {
-    Node* newNode = new Node(value);
+    Node<T>* newNode = new Node<T>(value);
     if (empty())
     {
         head = tail = newNode;
@@ -106,7 +106,7 @@ void Container<T>::push_back(const T& value)
 template <typename T>
 void Container<T>::push_front(const T& value)
 {
-    Node* newNode = new Node(value);
+    Node<T>* newNode = new Node<T>(value);
     if (empty())
     {
         head = tail = newNode;
@@ -146,7 +146,7 @@ void Container<T>::pop_front()
                                  0, count);
     }
 
-    Node* temp = head;
+    Node<T>* temp = head;
     head = head->next;
     if (head)
     {
@@ -170,7 +170,7 @@ void Container<T>::pop_back()
                                  0, count);
     }
 
-    Node* temp = tail;
+    Node<T>* temp = tail;
     tail = tail->prev;
     if (tail)
     {
@@ -196,7 +196,7 @@ T& Container<T>::operator[](size_t index)
                                  index, count);
     }
 
-    Node* curr = head;
+    Node<T>* curr = head;
     for (size_t i = 0; i < index; ++i)
     {
         curr = curr->next;
@@ -214,7 +214,7 @@ const T& Container<T>::operator[](size_t index) const
                                  index, count);
     }
 
-    Node* curr = head;
+    Node<T>* curr = head;
     for (size_t i = 0; i < index; ++i)
     {
         curr = curr->next;
@@ -294,8 +294,8 @@ bool Container<T>::operator==(const Container& other) const
         return false;
     }
 
-    Node* left = head;
-    Node* right = other.head;
+    Node<T>* left = head;
+    Node<T>* right = other.head;
     while (left && right)
     {
         if (!(left->data == right->data))
@@ -331,10 +331,10 @@ bool Container<T>::empty() const
 template <typename T>
 void Container<T>::clear()
 {
-    Node* curr = head;
+    Node<T>* curr = head;
     while (curr)
     {
-        Node* nextNode = curr->next;
+        Node<T>* nextNode = curr->next;
         delete curr;
         curr = nextNode;
     }
@@ -348,7 +348,7 @@ template <typename T>
 void Container<T>::writeText(std::ostream& os) const
 {
     ser::writeSize(os, count);
-    Node* curr = head;
+    Node<T>* curr = head;
     while (curr)
     {
         curr->data.writeText(os);
@@ -386,7 +386,7 @@ void Container<T>::writeBinary(std::ostream& os) const
     uint64_t total = static_cast<uint64_t>(count);
     os.write(reinterpret_cast<const char*>(&total), sizeof(total));
 
-    Node* curr = head;
+    Node<T>* curr = head;
     while (curr)
     {
         curr->data.writeBinary(os);

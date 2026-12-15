@@ -9,23 +9,24 @@
 // Объявления здесь, реализации — в src/Container.cpp.
 
 template <typename T>
+struct Node
+{
+    T data;
+    Node* prev = nullptr;
+    Node* next = nullptr;
+
+    Node(const T& val);
+    Node(T&& val);
+};
+
+template <typename T>
 class Container
 {
     friend class Iterator<T>;
 
 private:
-    struct Node
-    {
-        T data;
-        Node* prev = nullptr;
-        Node* next = nullptr;
-
-        Node(const T& val);
-        Node(T&& val);
-    };
-
-    Node* head = nullptr;
-    Node* tail = nullptr;
+    Node<T>* head = nullptr;
+    Node<T>* tail = nullptr;
     size_t count = 0;
 
 public:

@@ -6,7 +6,7 @@
 #include "Turist.hpp"
 
 template <typename T>
-Iterator<T>::Iterator(Node* node, const Container<T>* container)
+Iterator<T>::Iterator(NodeType* node, const Container<T>* container)
     : current(node), owner(container)
 {
 }

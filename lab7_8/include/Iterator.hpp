@@ -9,17 +9,20 @@ template <typename T>
 class Container;
 
 template <typename T>
+struct Node;
+
+template <typename T>
 class Iterator
 {
     friend class Container<T>;
 
 private:
-    using Node = typename Container<T>::Node;
+    using NodeType = ::Node<T>;
 
-    Node* current = nullptr;              // nullptr — это end()
+    NodeType* current = nullptr;          // nullptr — это end()
     const Container<T>* owner = nullptr;  // нужен для --end()
 
-    Iterator(Node* node, const Container<T>* container);
+    Iterator(NodeType* node, const Container<T>* container);
 
 public:
     Iterator() = default;

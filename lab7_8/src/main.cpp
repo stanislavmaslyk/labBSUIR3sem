@@ -10,6 +10,7 @@ int main()
 {
     Database db;
 
+    // Стеки лаб. №8 (в файлы не сохраняются)
     std::stack<Human> humansStack;
     std::stack<Entrepreneur> entrepreneursStack;
     std::stack<Turist> turistsStack;
