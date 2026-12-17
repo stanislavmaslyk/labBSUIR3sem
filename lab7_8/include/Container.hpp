@@ -30,8 +30,6 @@ private:
     size_t count = 0;
 
 public:
-    using iterator = Iterator<T>;
-
     Container() = default;
 
     Container(const Container& other);

@@ -10,13 +10,13 @@
 // --- Node ---
 
 template <typename T>
-Deque<T>::Node::Node(const T& val)
+Node<T>::Node(const T& val)
     : data(val), prev(nullptr), next(nullptr)
 {
 }
 
 template <typename T>
-Deque<T>::Node::Node(T&& val)
+Node<T>::Node(T&& val)
     : data(std::move(val)), prev(nullptr), next(nullptr)
 {
 }
@@ -26,7 +26,7 @@ Deque<T>::Node::Node(T&& val)
 template <typename T>
 Deque<T>::Deque(const Deque& other)
 {
-    Node* curr = other.head;
+    Node<T>* curr = other.head;
     while (curr)
     {
         push_back(curr->data);
@@ -55,7 +55,7 @@ Deque<T>& Deque<T>::operator=(const Deque& other)
     if (this != &other)
     {
         clear();
-        Node* curr = other.head;
+        Node<T>* curr = other.head;
         while (curr)
         {
             push_back(curr->data);
@@ -86,7 +86,7 @@ Deque<T>& Deque<T>::operator=(Deque&& other) noexcept
 template <typename T>
 void Deque<T>::push_back(const T& value)
 {
-    Node* newNode = new Node(value);
+    Node<T>* newNode = new Node<T>(value);
     if (empty())
     {
         head = tail = newNode;
@@ -103,7 +103,7 @@ void Deque<T>::push_back(const T& value)
 template <typename T>
 void Deque<T>::push_front(const T& value)
 {
-    Node* newNode = new Node(value);
+    Node<T>* newNode = new Node<T>(value);
     if (empty())
     {
         head = tail = newNode;
@@ -143,7 +143,7 @@ void Deque<T>::pop_front()
                                  0, count);
     }
 
-    Node* temp = head;
+    Node<T>* temp = head;
     head = head->next;
     if (head)
     {
@@ -167,7 +167,7 @@ void Deque<T>::pop_back()
                                  0, count);
     }
 
-    Node* temp = tail;
+    Node<T>* temp = tail;
     tail = tail->prev;
     if (tail)
     {
@@ -193,7 +193,7 @@ T& Deque<T>::operator[](size_t index)
                                  index, count);
     }
 
-    Node* curr = head;
+    Node<T>* curr = head;
     for (size_t i = 0; i < index; ++i)
     {
         curr = curr->next;
@@ -211,7 +211,7 @@ const T& Deque<T>::operator[](size_t index) const
                                  index, count);
     }
 
-    Node* curr = head;
+    Node<T>* curr = head;
     for (size_t i = 0; i < index; ++i)
     {
         curr = curr->next;
@@ -248,7 +248,7 @@ T& Deque<T>::back()
 template <typename T>
 int Deque<T>::find(const T& value) const
 {
-    Node* curr = head;
+    Node<T>* curr = head;
     int index = 0;
     while (curr)
     {
@@ -279,10 +279,10 @@ bool Deque<T>::empty() const
 template <typename T>
 void Deque<T>::clear()
 {
-    Node* curr = head;
+    Node<T>* curr = head;
     while (curr)
     {
-        Node* nextNode = curr->next;
+        Node<T>* nextNode = curr->next;
         delete curr;
         curr = nextNode;
     }
@@ -305,7 +305,7 @@ void Deque<T>::print(std::ostream& os) const
     // затем для каждого элемента выводятся только строки данных.
     head->data.printTableHeader(os);
 
-    Node* curr = head;
+    Node<T>* curr = head;
     size_t idx = 0;
     while (curr)
     {

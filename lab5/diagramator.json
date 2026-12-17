@@ -53,8 +53,8 @@
       "y": 1660.428528433143
     },
     "class_container_exception": {
-      "x": -493.71622557265584,
-      "y": 347.5615643949286
+      "x": -73.60538327903109,
+      "y": 678.0449556454904
     },
     "class_deque": {
       "x": 890.9271312092698,
@@ -65,20 +65,20 @@
       "y": 985.5501377697728
     },
     "class_exception": {
-      "x": -9.116102858779982,
-      "y": 78.18712213612093
+      "x": 243.32130915755107,
+      "y": 440.8647611396124
     },
     "class_file_exception": {
-      "x": -38.56848768995954,
-      "y": 349.03927793708914
+      "x": 960.0,
+      "y": 1074.0
     },
     "class_human": {
       "x": 1203.638613467656,
       "y": 432.2617457325248
     },
     "class_input_exception": {
-      "x": 365.4693558515027,
-      "y": 355.1876051963248
+      "x": 389.275516943657,
+      "y": 683.6299668323104
     },
     "class_input_validator": {
       "x": 926.1639028676576,
@@ -95,10 +95,6 @@
     "struct_border_crossing": {
       "x": 0.0,
       "y": 0.0
-    },
-    "struct_database": {
-      "x": 472.61509413379355,
-      "y": 684.1903915931229
     },
     "struct_deque_1_1_node": {
       "x": 946.2322528239658,
@@ -158,10 +154,6 @@
       "attributes": false,
       "methods": false
     },
-    "struct_database": {
-      "attributes": false,
-      "methods": false
-    },
     "struct_deque_1_1_node": {
       "attributes": false,
       "methods": false
@@ -177,18 +169,16 @@
     "class_deque": false,
     "class_entrepreneur": false,
     "class_exception": false,
-    "class_file_exception": false,
+    "class_file_exception": true,
     "class_human": false,
     "class_input_exception": false,
     "class_input_validator": true,
     "class_string": true,
     "class_turist": false,
     "struct_border_crossing": true,
-    "struct_database": false,
     "struct_deque_1_1_node": false,
     "struct_tax_payment": true
   },
-  "hiddenRelationTypes": [],
   "connections": [],
   "notes": []
 }

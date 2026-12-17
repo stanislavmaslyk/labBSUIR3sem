@@ -1,7 +1,5 @@
 #pragma once
 
-#include <cstddef>
-
 // Итератор (лаб. №7): двунаправленный, как у std::list.
 // Объявления здесь, реализации — в src/Iterator.cpp.
 

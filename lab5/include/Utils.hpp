@@ -2,8 +2,6 @@
 
 #include "MyString.h"
 #include <format>
-#include <iostream>
-#include <limits>
 #include <cmath>
 
 struct TaxPayment
@@ -37,29 +35,6 @@ struct BorderCrossing
         return !(*this == other);
     }
 };
-
-inline void clear_input_buffer(std::istream& is)
-{
-    is.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
-}
-
-inline int read_int(std::istream& is, const char* text)
-{
-    std::cout << text;
-    int val = 0;
-    is >> val;
-    clear_input_buffer(is);
-    return val;
-}
-
-inline double read_double(std::istream& is, const char* text)
-{
-    std::cout << text;
-    double val = 0.0;
-    is >> val;
-    clear_input_buffer(is);
-    return val;
-}
 
 inline std::string format_tax(const TaxPayment& tp)
 {

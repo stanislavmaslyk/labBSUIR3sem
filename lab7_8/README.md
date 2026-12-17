@@ -27,7 +27,7 @@ Algorithm<T>   — работает только с парой итератор�
 `size`, `empty`, `clear`, `print`, `operator<<`, а также сериализация
 `writeText/readText/writeBinary/readBinary` из лабораторной №6.
 Добавились `begin()` и `end()`, возвращающие `Iterator<T>` (как `begin()`
-и `end()` у STL-контейнеров из лекции), и псевдоним `Container<T>::iterator`.
+и `end()` у STL-контейнеров из лекции).
 
 Поиск `Container::find` теперь внутри не проходит по узлам вручную,
 а вызывает `Algorithm::find` и `Algorithm::distance`.
